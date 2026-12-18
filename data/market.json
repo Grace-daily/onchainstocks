@@ -1,25 +1,25 @@
 {
   "source": "Get Real Stocks",
   "sourceUrl": "https://getrealstocks.com/",
-  "updatedAt": "2026-12-18T05:15:23.913Z",
+  "updatedAt": "2026-12-18T14:58:44.824Z",
   "metrics": [
     {
       "id": "spot",
       "label": "现货成交量 · 24H",
-      "value": "$348.7M",
-      "changePct": -46.18
+      "value": "$339.9M",
+      "changePct": -45.84
     },
     {
       "id": "perp",
       "label": "合约成交量 · 24H",
-      "value": "$28.5B",
-      "changePct": -79.17
+      "value": "$27.6B",
+      "changePct": -78.92
     },
     {
       "id": "oi",
       "label": "未平仓量 · 全市场",
       "value": "$2.8B",
-      "changePct": -66.41
+      "changePct": -66.39
     }
   ]
 }
