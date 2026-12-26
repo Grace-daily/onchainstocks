@@ -1,12 +1,12 @@
 {
   "source": "Get Real Stocks",
   "sourceUrl": "https://getrealstocks.com/",
-  "updatedAt": "2026-12-26T20:06:15.104Z",
+  "updatedAt": "2026-12-26T23:38:39.722Z",
   "metrics": [
     {
       "id": "spot",
       "label": "现货成交量 · 24H",
-      "value": "$202.8M",
+      "value": "$198.8M",
       "changePct": -60.05
     },
     {
